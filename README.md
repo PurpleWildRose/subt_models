@@ -10,6 +10,14 @@ sudo apt install git-lfs
 git clone https://github.com/PurpleWildRose/subt_models.git
 ```
 
+# Commit
+```
+# 只是想在本地恢复 .dae 实体文件
+
+# 先确认 LFS 文件
+git lfs ls-files
+```
+
 # 双显卡笔记本强制 NVIDIA 独显
 Ubuntu 笔记本 Intel 核显 + NVIDIA 独显，默认会分配图形程序给核显，导致 GPU 利用率极低
 
