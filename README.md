@@ -16,6 +16,12 @@ git clone https://github.com/PurpleWildRose/subt_models.git
 
 # 先确认 LFS 文件
 git lfs ls-files
+
+# 然后下载
+git lfs pull
+
+# 检查
+xmllint ?.dae
 ```
 
 # 双显卡笔记本强制 NVIDIA 独显
