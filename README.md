@@ -4,6 +4,12 @@ Learn more about the database [here](http://gazebosim.org/tutorials?tut=model_st
 
 Learn how to contribute models [here](http://gazebosim.org/tutorials?tut=model_contrib&cat=build_robot).
 
+# Download
+```
+sudo apt install git-lfs
+git clone https://github.com/PurpleWildRose/subt_models.git
+```
+
 # 双显卡笔记本强制 NVIDIA 独显
 Ubuntu 笔记本 Intel 核显 + NVIDIA 独显，默认会分配图形程序给核显，导致 GPU 利用率极低
 
